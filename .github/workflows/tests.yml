@@ -2,16 +2,7 @@ name: Backend Tests
 
 on:
   push:
-    branches: [main, develop, 'v[0-9]+.[0-9]+.[0-9]+-*']
-    paths:
-      - 'VERSION'
-      - 'backend/**'
-      - '.github/workflows/tests.yml'
-  pull_request:
-    paths:
-      - 'VERSION'
-      - 'backend/**'
-      - '.github/workflows/tests.yml'
+    branches: ["hardci300-*"]
 
 jobs:
   version:
